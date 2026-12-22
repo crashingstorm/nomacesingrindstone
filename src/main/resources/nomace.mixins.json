@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "nomace.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": ["MaceGrindstoneMixin"],
+  "injectors": { "defaultRequire": 1 }
+}
